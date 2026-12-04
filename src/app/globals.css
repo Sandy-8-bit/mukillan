@@ -10,3 +10,9 @@
 @media(min-width:900px){.projects{padding-top:65px}.projects .section-top{margin-bottom:28px}.projects .section-heading{padding:4px 0}}
 .hero-portrait{object-fit:contain;object-position:center bottom}
 @media(max-width:650px){.tag-one,.tag-three{left:-10%}.tag-two,.tag-four{right:-10%}}
+
+.polaroid-photo{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover}
+
+
+
+
