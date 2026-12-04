@@ -19,7 +19,7 @@
     { title: 'Graphic Design', items: ['Figma', 'Canva', 'Photoshop Express', 'Lightroom', 'FlutterFlow'] },
     { title: 'Video Editing', items: ['DaVinci Resolve', 'Premiere Pro', 'CapCut'] },
     { title: 'Data analyst tools', items: ['Google Analytics', 'Apache Spark', 'Excel', 'Power BI'] },
-    { title: 'Web & Code', items: ['HTML', 'CSS', 'Python', 'Git'] },
+    { title: 'Web & Code', items: ['HTML', 'CSS', 'Python', 'Git','JavaScript' ,'SQL' ,'React'] },
     { title: 'Soft Skills', items: ['Collaboration', 'Adaptability', 'Open-mindedness', 'Business Management'] },
   ],
 };
